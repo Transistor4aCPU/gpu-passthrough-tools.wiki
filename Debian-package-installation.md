@@ -2,4 +2,4 @@
 `wget https://github.com/Transistor4aCPU/gpu-passthrough-tools/releases/download/gptools-0.2/gptools-0.2-amd64.deb`
 
 * Install Debian package
-`sudo dpkg -i gptools-0.1-amd64.deb`
+`sudo dpkg -i gptools-0.2-amd64.deb`
