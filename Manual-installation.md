@@ -8,4 +8,4 @@ Change to folder
 `cd gpu-passthrough-tools/`
 
 Move the start file
-`sudo mv gptools /usr/bin/gptools`
+`sudo mv gptools /usr/bin/gptools # Use mv  gptools-gui /usr/bin/gptools-gui for the GUI version`
